@@ -41,9 +41,6 @@ Disease_prediction/
 Open PowerShell in the project folder:
 
 ```powershell
-git clone https://github.com/adityav-123/ML_Project.git
-cd ML_Project
-
 py -3 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
@@ -78,9 +75,6 @@ To stop the server, press `Ctrl+C`.
 Open Terminal in the project folder:
 
 ```bash
-git clone https://github.com/adityav-123/ML_Project.git
-cd ML_Project
-
 python3 -m venv .venv
 source .venv/bin/activate
 
